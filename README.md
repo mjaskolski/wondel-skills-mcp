@@ -1,4 +1,4 @@
-# Wondel Skills MCP
+# Wondel.ai Skills MCP
 
 Let your agent ask which skill to use — then hand it over.
 
