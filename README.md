@@ -1,4 +1,6 @@
 # Wondel.ai Skills MCP
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-mjaskolski-wondel-skills-mcp-fd0b8327/badge.svg)](https://www.tensorblock.co/mcp/servers/github-mjaskolski-wondel-skills-mcp-fd0b8327)
+
 
 Let your agent ask which skill to use — then hand it over.
 
