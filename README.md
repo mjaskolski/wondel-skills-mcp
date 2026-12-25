@@ -2,7 +2,7 @@
 
 Let your agent ask which skill to use — then hand it over.
 
-An open, **read-only** MCP server over 50 book-based agent skills and 12 guided journeys, from [Wondel.ai](https://wondel.ai). It routes a task to the right framework, tells your agent which ones to skip and why, and serves the real SKILL.md in-session. No install, no account, no auth.
+An open, **read-only** MCP server over 53 agent skills and 14 guided journeys, from [Wondel.ai](https://wondel.ai). It routes a task to the right framework, tells your agent which ones to skip and why, and serves the real SKILL.md in-session. No install, no account, no auth.
 
 ## Connect
 
