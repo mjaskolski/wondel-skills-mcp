@@ -12,6 +12,8 @@ Streamable HTTP, one URL, nothing to configure.
 claude mcp add --transport http wondel-skills https://skills.wondel.ai/mcp
 ```
 
+[![Add to Kiro](https://kiro.dev/images/add-to-kiro.svg)](https://kiro.dev/launch/mcp/add?name=wondel-ai-skills&config=%7B%22url%22%3A%22https%3A%2F%2Fskills.wondel.ai%2Fmcp%22%7D)
+
 In any client that takes an `mcpServers` block — Cursor, Codex, OpenClaw and the rest:
 
 ```json
@@ -36,5 +38,10 @@ In any client that takes an `mcpServers` block — Cursor, Codex, OpenClaw and t
 | `get_journey(slug? \| goal?)` | One guided journey as a phase plan: ordered skills, the decision question each phase answers, and go/no-go gates. |
 
 Every tool is read-only and annotated as such.
+
+## Privacy and support
+
+- **What we record:** for each call, the tool, its arguments, a truncated result, the duration and your client's user agent. It goes to our own PostHog on EU servers. There is no account and no cookie. See the [Privacy Policy](https://wondel.ai/privacy).
+- **Support:** support@wondel.ai, or [open an issue](https://github.com/mjaskolski/wondel-skills-mcp/issues).
 
 Info: https://skills.wondel.ai/mcp · Contact: contact@wondel.ai · [Wondel.ai](https://wondel.ai) — product studio building consumer AI experiences (text, image, video, voice), Warsaw, Poland.
